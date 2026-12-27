@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-label="Systems Lab Telemetry Neofetch Card">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0221"/>
+      <stop offset="100%" stop-color="#190a32"/>
+    </linearGradient>
+    <linearGradient id="termBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#ff2a85"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="897" height="267" rx="16" fill="url(#termBg)" stroke="url(#termBorder)" stroke-width="1.6"/>
+  <!-- Window Bar -->
+  <rect x="2" y="2" width="896" height="36" rx="14" fill="#14062b"/>
+  <rect x="2" y="24" width="896" height="14" fill="#14062b"/>
+  <line x1="2" y1="38" x2="898" y2="38" stroke="#a855f7" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="24" cy="20" r="5.5" fill="#ff2a85"/>
+  <circle cx="44" cy="20" r="5.5" fill="#ff9e64"/>
+  <circle cx="64" cy="20" r="5.5" fill="#34d399"/>
+  <text x="450" y="24" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600" fill="#e9d5ff">okta@arm64-lab ~ % neofetch --telemetry</text>
+
+  <!-- Animated Orbital ARM64 Core Emblem -->
+  <g transform="translate(135, 148)">
+    <circle cx="0" cy="0" r="76" fill="#a855f7" opacity="0.09"/>
+    <g>
+      <ellipse cx="0" cy="0" rx="68" ry="26" fill="none" stroke="#ff2a85" stroke-opacity="0.65" stroke-width="1.5" transform="rotate(-28)"/>
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <ellipse cx="0" cy="0" rx="68" ry="26" fill="none" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.3" transform="rotate(32)"/>
+      <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="11s" repeatCount="indefinite"/>
+    </g>
+    <polygon points="0,-40 35,-20 35,20 0,40 -35,20 -35,-20" fill="#1b0838" stroke="#ff9e64" stroke-width="2"/>
+    <text x="0" y="5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="800" fill="#ffffff" letter-spacing="1">ARM64</text>
+    <text x="0" y="20" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" font-weight="700" fill="#ff2a85">LAB v1.0</text>
+  </g>
+
+  <!-- Vertical Separator -->
+  <line x1="252" y1="60" x2="252" y2="236" stroke="#a855f7" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Telemetry Header -->
+  <text x="275" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="800" fill="#ff9e64">okta@arm64-lab</text>
+  <text x="415" y="64" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#94a3b8">&#9472;&#9472; LOW-LEVEL SYSTEMS PROFILE</text>
+
+  <text x="275" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#ff2a85">OPERATOR    </text><text x="382" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94a3b8">:</text><text x="398" y="86" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#f8fafc">Febi Oktavian Saputra (Oktaaa-arch)</text><text x="275" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#ff2a85">BASE        </text><text x="382" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94a3b8">:</text><text x="398" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#ff9e64">Surabaya, Indonesia  [UTC+7 WIB]</text><text x="275" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#ff2a85">HOST / ARCH </text><text x="382" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94a3b8">:</text><text x="398" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#e9d5ff">Android ARM64 (aarch64) &#183; Termux Workbench</text><text x="275" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#ff2a85">CORE STACK  </text><text x="382" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94a3b8">:</text><text x="398" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#fbcfe8">C++20 &#183; Rust &#183; Kotlin &#183; Lua 5.4 &#183; TypeScript</text><text x="275" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#ff2a85">SPECIALTY   </text><text x="382" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94a3b8">:</text><text x="398" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#22d3ee">NDK/JNI &#183; Memory Tooling &#183; KernelSU / Magisk</text><text x="275" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#ff2a85">ACTIVE LABS </text><text x="382" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94a3b8">:</text><text x="398" y="206" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#d8b4fe">ToolsEngineAndroid &#183; oktadev_mega &#183; okta-portfolio</text><text x="275" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700" fill="#ff2a85">PORTFOLIO   </text><text x="382" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94a3b8">:</text><text x="398" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#ff9e64">okta-portfolio-mu.vercel.app</text>
+
+  <!-- Blinking prompt cursor -->
+  <text x="275" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#22d3ee">$ status: building native Android tooling &amp; root modules</text>
+  <rect x="676" y="243" width="8" height="13" fill="#ff2a85">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+</svg>

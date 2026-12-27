@@ -1,36 +1,39 @@
-name: GitHub Profile 3D Contrib
+name: Update Synthwave Profile
 
 on:
   schedule:
-    - cron: "0 18 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
+  issues:
+    types: [opened, edited, closed]
 
 permissions:
   contents: write
+  issues: read
 
 jobs:
-  build:
+  update:
     runs-on: ubuntu-latest
-    name: generate-github-profile-3d-contrib
+    name: rebuild-profile-svgs-and-readme
     steps:
       - uses: actions/checkout@v4
       - uses: yoshi389111/github-profile-3d-contrib@0.7.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
-      - name: Generate live profile badges SVG
+      - name: Generate Synthwave SVGs, Activity Feed & Guestbook
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
-        run: python3 scripts/gen_badges.py
-      - name: Commit & Push generated SVGs
+        run: python3 scripts/build_profile.py
+      - name: Commit & Push updated profile
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A profile-3d-contrib/ assets/profile-badges.svg
+          git add -A assets/ profile-3d-contrib/ README.md
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: update 3D contribution profile and live badges"
+            git commit -m "chore: refresh synthwave profile assets and dynamic feeds"
             git push
           fi
