@@ -90,11 +90,12 @@
 <br/>
 
 <!-- ACTIVITY:START -->
+- `2026-12-27` Published release **v1.0.0** in [Oktaaa-arch/IDAAndroid](https://github.com/Oktaaa-arch/IDAAndroid)
+- `2026-12-27` Starred [Oktaaa-arch/oktadev_mega](https://github.com/Oktaaa-arch/oktadev_mega)
+- `2026-12-27` Starred [Oktaaa-arch/ToolsEngineAndroid](https://github.com/Oktaaa-arch/ToolsEngineAndroid)
+- `2026-12-27` Starred [Oktaaa-arch/Oktaaa-arch](https://github.com/Oktaaa-arch/Oktaaa-arch)
+- `2026-12-27` Created branch `main` in [Oktaaa-arch/ToolsEngineAndroid](https://github.com/Oktaaa-arch/ToolsEngineAndroid)
 - `2026-12-27` Published release **v1.0.0** in [Oktaaa-arch/ToolsEngineAndroid](https://github.com/Oktaaa-arch/ToolsEngineAndroid)
-- `2026-12-27` Published release **v2.0.0** in [Oktaaa-arch/oktadev_mega](https://github.com/Oktaaa-arch/oktadev_mega)
-- `2026-12-22` Starred [2Crafty/CR4FTY.JAILBREAK](https://github.com/2Crafty/CR4FTY.JAILBREAK)
-- `2026-12-19` Opened issue `#396` in [scarif-labs/horus](https://github.com/scarif-labs/horus)
-- `2026-12-14` Created branch `main` in [Oktaaa-arch/okta-portfolio](https://github.com/Oktaaa-arch/okta-portfolio)
 <!-- ACTIVITY:END -->
 
 </details>

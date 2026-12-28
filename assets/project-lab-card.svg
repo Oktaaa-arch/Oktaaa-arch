@@ -19,7 +19,7 @@
 
   <!-- Right Badge -->
   <rect x="315" y="21" width="96" height="24" rx="12" fill="#120426" stroke="#a855f7" stroke-opacity="0.8" stroke-width="1"/>
-  <text x="363" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#a855f7">4 REPOS</text>
+  <text x="363" y="37" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#a855f7">5 REPOS</text>
 
   <!-- Description -->
   <text x="24" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#e2e8f0">Browse all public repositories, releases,</text>
@@ -28,5 +28,5 @@
   <line x1="24" y1="122" x2="411" y2="122" stroke="#a855f7" stroke-opacity="0.28" stroke-width="1"/>
 
   <rect x="24" y="142" width="56" height="22" rx="11" fill="#120426" stroke="#ff9e64" stroke-opacity="0.6" stroke-width="1"/><text x="52.0" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#e9d5ff">ARM64</text><rect x="88" y="142" width="60" height="22" rx="11" fill="#120426" stroke="#ff9e64" stroke-opacity="0.6" stroke-width="1"/><text x="118.0" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#e9d5ff">Termux</text><rect x="156" y="142" width="56" height="22" rx="11" fill="#120426" stroke="#ff9e64" stroke-opacity="0.6" stroke-width="1"/><text x="184.0" y="157" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#e9d5ff">OSS</text>
-  <text x="411" y="157" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#ff9e64">FLW 1  STR 0</text>
+  <text x="411" y="157" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#ff9e64">FLW 1  STR 3</text>
 </svg>

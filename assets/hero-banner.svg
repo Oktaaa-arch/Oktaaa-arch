@@ -76,10 +76,10 @@
       <text x="44" y="16" text-anchor="middle" fill="#e9d5ff">FLW 1</text>
 
       <rect x="96" y="0" width="84" height="24" rx="12" fill="#0d0221" fill-opacity="0.82" stroke="#ff9e64" stroke-opacity="0.75" stroke-width="1"/>
-      <text x="138" y="16" text-anchor="middle" fill="#ff9e64">STR 0</text>
+      <text x="138" y="16" text-anchor="middle" fill="#ff9e64">STR 3</text>
 
       <rect x="188" y="0" width="88" height="24" rx="12" fill="#0d0221" fill-opacity="0.82" stroke="#ff2a85" stroke-opacity="0.75" stroke-width="1"/>
-      <text x="232" y="16" text-anchor="middle" fill="#fbcfe8">REP 4</text>
+      <text x="232" y="16" text-anchor="middle" fill="#fbcfe8">REP 5</text>
     </g>
 
     <!-- Main Hero Typography -->
