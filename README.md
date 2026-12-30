@@ -90,12 +90,12 @@
 <br/>
 
 <!-- ACTIVITY:START -->
+- `2026-12-29` Published release **v1.0.0** in [Oktaaa-arch/dotfiles](https://github.com/Oktaaa-arch/dotfiles)
 - `2026-12-29` Created branch `main` in [Oktaaa-arch/VeloArch](https://github.com/Oktaaa-arch/VeloArch)
 - `2026-12-29` Published release **v0.1.0-beta** in [Oktaaa-arch/VeloArch](https://github.com/Oktaaa-arch/VeloArch)
 - `2026-12-27` Created branch `main` in [Oktaaa-arch/IDAAndroid](https://github.com/Oktaaa-arch/IDAAndroid)
 - `2026-12-27` Created branch `main` in [Oktaaa-arch/Oktaaa-arch](https://github.com/Oktaaa-arch/Oktaaa-arch)
 - `2026-12-27` Pushed **1** commit(s) to [Oktaaa-arch/Oktaaa-arch](https://github.com/Oktaaa-arch/Oktaaa-arch)
-- `2026-12-27` Published release **v1.0.0** in [Oktaaa-arch/IDAAndroid](https://github.com/Oktaaa-arch/IDAAndroid)
 <!-- ACTIVITY:END -->
 
 </details>
